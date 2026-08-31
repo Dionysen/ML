@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+
+# Jupyter 自动保存的临时检查点
+.ipynb_checkpoints/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 数据集与模型权重（建议大文件不要直接提交 Git）
+data/
+*.pth
+*.onnx
